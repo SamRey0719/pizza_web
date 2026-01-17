@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gusto Autentico | Premium Handcrafted Pizza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Gusto<span class="accent">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#menu" class="btn btn-primary">Order Now</a>
+            <div class="cart-icon">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="tagline">Authentic Italian Taste</span>
+            <h1>Taste the <br> <span class="text-highlight">Passion</span> in Every Slice</h1>
+            <p>Hand-tossed dough, San Marzano tomatoes, and 24-month aged parmesan. Experience the true art of pizza making.</p>
+            <div class="hero-btns">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#story" class="btn btn-secondary">Our Story</a>
+            </div>
+            <div class="delivery-badge">
+                <i class="fa-solid fa-person-biking"></i>
+                <div>
+                    <span>Fast Delivery</span>
+                    <small>Within 30 mins</small>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="assets/hero.png" alt="Delicious Steaming Pizza" class="floating-pizza">
+            <div class="floating-card card-1">
+                <i class="fa-solid fa-fire"></i>
+                <span>Wood Fired</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="fa-solid fa-leaf"></i>
+                <span>Fresh Basil</span>
+            </div>
+        </div>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <div class="section-header">
+            <span class="sub-heading">Our Menu</span>
+            <h2>Curated Masterpieces</h2>
+            <p>From classic Neapolitan to modern gourmet fusions.</p>
+        </div>
+        
+        <div class="menu-grid">
+            <!-- Pizza Card 1 -->
+            <div class="pizza-card">
+                <div class="card-image">
+                    <img src="assets/margherita.png" alt="Margherita Pizza">
+                    <span class="price">$14</span>
+                </div>
+                <div class="card-content">
+                    <h3>Classic Margherita</h3>
+                    <p>San Marzano tomato sauce, fresh buffalo mozzarella, aromatic basil, extra virgin olive oil.</p>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Pizza Card 2 -->
+            <div class="pizza-card highlight">
+                <div class="badge">Bestseller</div>
+                <div class="card-image">
+                    <img src="assets/pepperoni.png" alt="Spicy Pepperoni Pizza">
+                    <span class="price">$18</span>
+                </div>
+                <div class="card-content">
+                    <h3>Spicy Pepperoni</h3>
+                    <p>Double fermented dough, spicy cup pepperoni, mozzarella blend, hot honey drizzle.</p>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+
+            <!-- Pizza Card 3 -->
+            <div class="pizza-card">
+                <div class="card-image">
+                    <img src="assets/veggie.png" alt="Veggie Supreme Pizza">
+                    <span class="price">$16</span>
+                </div>
+                <div class="card-content">
+                    <h3>Garden Supreme</h3>
+                    <p>Roasted bell peppers, mushrooms, red onions, kalamata olives, sweet corn, oregano.</p>
+                    <button class="btn-add">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="story" class="story-section">
+        <div class="story-content">
+            <h2>Not Just Pizza, <br> It's a <span class="text-highlight">Tradition</span></h2>
+            <p>founded in 2012, Gusto Autentico started with a simple mission: to bring the authentic taste of Naples to your doorstep.</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="number">10k+</span>
+                    <span class="label">Happy Eaters</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">12</span>
+                    <span class="label">Years Baking</span>
+                </div>
+                <div class="stat-item">
+                    <span class="number">4.9</span>
+                    <span class="label">Star Rating</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">Gusto<span class="accent">.</span></div>
+                <p>Premium pizza delivery for the modern connoisseur.</p>
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="#">About</a>
+                <a href="#">Careers</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <a href="#">Contact</a>
+                <a href="#">FAQ</a>
+                <a href="#">Terms</a>
+            </div>
+            <div class="newsletter">
+                <h4>Stay Updated</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Gusto Autentico. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
